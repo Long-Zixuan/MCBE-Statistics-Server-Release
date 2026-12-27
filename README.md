@@ -25,8 +25,6 @@ It started as the injected "LoongLy MCBE Statistics Server" DLL; the 3.1.x line 
 | Overlay | Font-size slider, show/hide hotkey, auto-saved JSON settings |
 | Extras | Embedded Inter font, Credits window |
 
-> **Not ported yet:** player game data (position, yaw/pitch, speed, targeted block).
-> If `Settings -> Show Game Data` is enabled, the overlay shows `Game Data: N/A`.
 
 ## Requirements
 

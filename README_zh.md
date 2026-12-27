@@ -26,8 +26,6 @@ LeviLamina 原生模组移植版。
 | 悬浮窗 | 字号滑块、显示/隐藏快捷键、JSON 配置自动保存 |
 | 其它 | 内嵌 Inter 字体、Credits 窗口 |
 
-> **暂未移植：** 玩家游戏数据（坐标、朝向、速度、指向方块）。
-> 打开 `Settings -> Show Game Data` 时界面会显示 `Game Data: N/A`。
 
 ## 环境要求
 
