@@ -13,7 +13,7 @@
 
 它的前身是注入式 DLL 版本的 “LoongLy MCBE Statistics Server”；3.1.x 是完整的
 LeviLamina 原生模组移植版。
-
+![img1](./screenshot/img1.png)
 ## 功能
 
 | 功能 | 内容 |

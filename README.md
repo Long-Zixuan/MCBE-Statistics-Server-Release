@@ -12,7 +12,7 @@ It is a client-side mod built on [LeviLamina](https://github.com/LiteLDev/LeviLa
 panel over the game through the DXGI swap chain.
 
 It started as the injected "LoongLy MCBE Statistics Server" DLL; the 3.1.x line is a native LeviLamina port.
-
+![img1](./screenshot/img1.png)
 ## Features
 
 | Feature | What you get |
