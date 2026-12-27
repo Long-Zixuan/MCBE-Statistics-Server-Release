@@ -1,0 +1,23 @@
+format = 4
+id = "github.com/Long-Zixuan/MCBE-Statistics-Server-Release"
+version = "3.1.0"
+
+[info]
+name = "LMSS - LoongLy MCBE Statistics Server"
+description = "In-game FPS, hardware and system statistics overlay for Minecraft Bedrock Edition (LeviLamina client)."
+tags = ["statistics", "fps", "overlay", "hardware", "client"]
+logo = "https://raw.githubusercontent.com/Long-Zixuan/MCBE-Statistics-Server-Release/main/icon.png"
+
+# LMSS is a client-side in-game overlay (Windows x64).
+# LeviLauncher / lip installs it into the instance's mods/lmss/ directory.
+[[variants.""]]
+side = "client"
+platform = "win-x64"
+
+[variants."".deps]
+"github.com/LiteLDev/LeviLamina" = "26.60.*"
+
+[[variants."".assets]]
+type = "zip"
+urls = ["https://{{id}}/releases/download/v{{version}}/lmss-client-windows-x64.zip"]
+place = [{ src = "lmss/", dest = "mods/lmss/" }]

@@ -1,0 +1,19 @@
+# Release artifacts are uploaded to GitHub Releases, not committed
+/dist/
+*.zip
+*.7z
+*.rar
+
+# Local build outputs
+/.xmake/
+/build/
+*.pdb
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vs/
+.vscode/
+.idea/
