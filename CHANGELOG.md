@@ -6,6 +6,12 @@ All notable changes to this project are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [3.1.1] - 2026-12-28
+
+### Fixed
+
+- Renderer initialization now runs on the game thread from LeviLamina's `AfterUIRenderEvent` instead of a private waiting thread. All event listeners and render hooks are released in `disable()`, so exiting the game no longer leaves LMSS running in the background.
+
 ## [3.1.0] - 2026-12-28
 
 First **LeviLamina** release (the classic injected-DLL line ended at 3.0.0).
@@ -25,7 +31,6 @@ First **LeviLamina** release (the classic injected-DLL line ended at 3.0.0).
 - Mouse capture is now handled through LeviLamina's `MouseInputEvent`.
 - Settings moved to `mods/lmss/config/LMSS.json`; logs go to `mods/lmss/data/logs.txt` and the LeviLamina log.
 - Target: Minecraft Bedrock 26.60.x client / LeviLamina 26.60.x.
-- Renderer initialization now runs on the game thread from LeviLamina's `AfterUIRenderEvent` instead of a private waiting thread. All event listeners and render hooks are released in `disable()`, so exiting the game no longer leaves LMSS running in the background.
 
 ### Known issues
 

@@ -11,7 +11,7 @@ LMSS is a lightweight in-game statistics overlay for **Minecraft: Bedrock Editio
 It is a client-side mod built on [LeviLamina](https://github.com/LiteLDev/LeviLamina) and draws a small Dear ImGui
 panel over the game through the DXGI swap chain.
 
-It started as the injected "LoongLy MCBE Statistics Server" DLL; version 3.1.0 is a native LeviLamina port.
+It started as the injected "LoongLy MCBE Statistics Server" DLL; the 3.1.x line is a native LeviLamina port.
 
 ## Features
 
@@ -77,5 +77,4 @@ The package targets the **client** side; its only dependency is
 
 If the overlay does not appear, check these logs first. The most common causes are a LeviLamina version
 that does not match the game, installing LMSS into a dedicated server, or a `manifest.json` / DLL mismatch.
-
 

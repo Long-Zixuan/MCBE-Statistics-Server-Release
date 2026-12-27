@@ -6,6 +6,12 @@
 
 格式遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [3.1.1] - 2026-12-28
+
+### 修复
+
+- 渲染初始化改为在游戏线程的 LeviLamina `AfterUIRenderEvent` 中进行，不再创建后台等待线程；`disable()` 会释放全部事件监听与渲染 Hook，退出游戏后不会残留 LMSS 进程/线程。
+
 ## [3.1.0] - 2026-12-28
 
 首个 **LeviLamina** 版本（旧的注入式 DLL 版本最后为 3.0.0）。
@@ -25,7 +31,6 @@
 - 鼠标捕获改由 LeviLamina 的 `MouseInputEvent` 处理。
 - 设置迁移到 `mods/lmss/config/LMSS.json`，日志写入 `mods/lmss/data/logs.txt` 及 LeviLamina 日志。
 - 目标版本：Minecraft 基岩版 26.60.x 客户端 / LeviLamina 26.60.x。
-- 渲染初始化改为在游戏线程的 LeviLamina `AfterUIRenderEvent` 中进行，不再创建后台等待线程；`disable()` 会释放全部事件监听与渲染 Hook，退出游戏后不会残留 LMSS 进程/线程。
 
 ### 已知问题
 

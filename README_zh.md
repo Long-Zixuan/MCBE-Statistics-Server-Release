@@ -11,7 +11,7 @@
 [LeviLamina](https://github.com/LiteLDev/LeviLamina) 客户端模组的形式实现，通过 DXGI
 交换链在游戏画面上方绘制一个 Dear ImGui 小窗口。
 
-它的前身是注入式 DLL 版本的 “LoongLy MCBE Statistics Server”；3.1.0 是完整的
+它的前身是注入式 DLL 版本的 “LoongLy MCBE Statistics Server”；3.1.x 是完整的
 LeviLamina 原生模组移植版。
 
 ## 功能
