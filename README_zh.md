@@ -21,6 +21,8 @@ LeviLamina 原生模组移植版。
 | 性能 | FPS、帧时间（ms） |
 | 系统占用 | CPU、GPU、内存占用率 |
 | 硬件信息 | CPU 型号 / 核心数 / 频率、GPU 名称 / 显存、内存大小 / 厂商 |
+| 图形 API | 在 Hardware info 的 GPU 信息中显示当前图形 API（Direct3D 11 / Direct3D 12） |
+| 游戏数据 | 坐标、Yaw/Pitch、速度（总速度 / 水平速度 / XYZ 分速度）、当前高亮方块的 ID（没有高亮方块时显示 `Block: N/A`） |
 | 悬浮窗 | 字号滑块、显示/隐藏快捷键、JSON 配置自动保存 |
 | 其它 | 内嵌 Inter 字体、Credits 窗口 |
 

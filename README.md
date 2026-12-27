@@ -20,6 +20,8 @@ It started as the injected "LoongLy MCBE Statistics Server" DLL; the 3.1.x line 
 | Performance | FPS and frame time (ms) |
 | System usage | CPU, GPU and RAM usage |
 | Hardware info | CPU model / core count / frequency, GPU name / VRAM, memory size / vendor |
+| Graphics API | Current graphics API (Direct3D 11 / Direct3D 12), shown under GPU Info in Hardware info |
+| Game data | Position, yaw/pitch, speed (total / horizontal / XYZ), ID of the currently highlighted block (`Block: N/A` when none) |
 | Overlay | Font-size slider, show/hide hotkey, auto-saved JSON settings |
 | Extras | Embedded Inter font, Credits window |
 
