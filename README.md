@@ -6,7 +6,6 @@
 
 ![Platform](https://img.shields.io/badge/platform-Bedrock%20%7C%20Windows%20x64-blue)
 ![Loader](https://img.shields.io/badge/loader-LeviLamina%2026.60-green)
-![License](https://img.shields.io/badge/license-AGPL--3.0-blue)
 
 LMSS is a lightweight in-game statistics overlay for **Minecraft: Bedrock Edition** on Windows x64.
 It is a client-side mod built on [LeviLamina](https://github.com/LiteLDev/LeviLamina) and draws a small Dear ImGui
@@ -79,38 +78,4 @@ The package targets the **client** side; its only dependency is
 If the overlay does not appear, check these logs first. The most common causes are a LeviLamina version
 that does not match the game, installing LMSS into a dedicated server, or a `manifest.json` / DLL mismatch.
 
-## Build from source
 
-The LeviLamina source lives in the `Levi/` folder of
-[MCBE-Statistics-Server](https://github.com/Long-Zixuan/MCBE-Statistics-Server).
-
-```powershell
-cd Levi
-xmake f -P . -c -y -p windows -a x64 -m release --target_type=client
-xmake -P .
-.\pack.ps1
-```
-
-Requirements: xmake 3.x, Visual Studio 2022 (MSVC toolchain + Windows SDK 10.0.26100), LLVM `clang-cl`.
-The first xmake run downloads LeviLamina 26.60.14, LeviBuildScript, Dear ImGui 1.92.4-docking and nlohmann_json.
-
-The packaged mod is written to `Levi\dist\lmss-client-windows-x64.zip`; the same filename is referenced by `lip.toml`.
-
-## Compatibility
-
-- Built against the LeviLamina **26.60.14** client SDK; also verified on LeviLamina **26.60.13**
-  with Minecraft Bedrock **1.26.60.05** (Windows).
-- Other 26.60.x builds will probably work, but are not tested. The LeviLamina major/minor version must match the game.
-
-## Credits
-
-- Original LMSS / MCBE-Statistics-Server by **LoongLy (Long-Zixuan)**.
-- [LeviLamina](https://github.com/LiteLDev/LeviLamina) — Bedrock Edition mod loader.
-- [Dear ImGui](https://github.com/ocornut/imgui) by Omar Cornut (MIT).
-- The ImGui present-hook rendering approach is based on
-  [MCBE-DLL-Menu](https://github.com/h-arvs/MCBE-DLL-Menu) by h-arvs (CC BY 4.0).
-- Inter font by Rasmus Andersson (SIL Open Font License 1.1).
-
-## License
-
-GNU Affero General Public License v3.0 — see [LICENSE](LICENSE).

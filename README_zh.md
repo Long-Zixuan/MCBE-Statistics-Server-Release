@@ -6,7 +6,6 @@
 
 ![平台](https://img.shields.io/badge/platform-Bedrock%20%7C%20Windows%20x64-blue)
 ![加载器](https://img.shields.io/badge/loader-LeviLamina%2026.60-green)
-![许可证](https://img.shields.io/badge/license-AGPL--3.0-blue)
 
 **LMSS** 是一个运行在 Minecraft 基岩版（Windows x64）中的轻量统计悬浮窗。它以
 [LeviLamina](https://github.com/LiteLDev/LeviLamina) 客户端模组的形式实现，通过 DXGI
@@ -78,40 +77,3 @@ lip install github.com/Long-Zixuan/MCBE-Statistics-Server-Release
 
 如果悬浮窗没有出现，请先查看以上日志。常见原因：LeviLamina 版本与游戏不匹配、
 装到了专用服务器，或 `manifest.json` 与 DLL 不匹配。
-
-## 从源码构建
-
-LeviLamina 版源码位于
-[MCBE-Statistics-Server](https://github.com/Long-Zixuan/MCBE-Statistics-Server) 仓库的 `Levi/` 目录。
-
-```powershell
-cd Levi
-xmake f -P . -c -y -p windows -a x64 -m release --target_type=client
-xmake -P .
-.\pack.ps1
-```
-
-需要：xmake 3.x、Visual Studio 2022（MSVC 工具链 + Windows SDK 10.0.26100）、
-LLVM `clang-cl`。首次运行 xmake 会下载 LeviLamina 26.60.14、LeviBuildScript、
-Dear ImGui 1.92.4-docking 和 nlohmann_json。
-
-打包产物为 `Levi\dist\lmss-client-windows-x64.zip`，与 `lip.toml` 中引用的文件名一致。
-
-## 兼容性
-
-- 使用 LeviLamina **26.60.14** 客户端 SDK 构建；已在 LeviLamina **26.60.13** +
-  Minecraft 基岩版 **1.26.60.05**（Windows）上验证。
-- 其它 26.60.x 版本理应可用，但未逐一测试。LeviLamina 的主/次版本必须与游戏版本匹配。
-
-## 致谢
-
-- 原版 LMSS / MCBE-Statistics-Server：**LoongLy（Long-Zixuan）**
-- [LeviLamina](https://github.com/LiteLDev/LeviLamina) —— 基岩版模组加载器
-- [Dear ImGui](https://github.com/ocornut/imgui)（作者 Omar Cornut，MIT）
-- ImGui Present Hook 渲染方案参考 [MCBE-DLL-Menu](https://github.com/h-arvs/MCBE-DLL-Menu)
-  （作者 h-arvs，CC BY 4.0）
-- Inter 字体：Rasmus Andersson（SIL Open Font License 1.1）
-
-## 许可
-
-GNU Affero General Public License v3.0，见 [LICENSE](LICENSE)。
